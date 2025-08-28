@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Fun Tools</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Mini Fun Tools</h1>
+
+        <!-- Calculator -->
+        <div class="tool">
+            <h2><i class="fas fa-calculator"></i> Calculator</h2>
+            <div class="input-group">
+                <input type="text" id="calc-input" placeholder="Try: 5 + 3 * 2" />
+                <button onclick="calculate()">
+                    <i class="fas fa-equals"></i> Calculate
+                </button>
+            </div>
+            <div class="result-container" id="calc-result-container">
+                <p id="calc-result">Enter an expression above</p>
+            </div>
+        </div>
+
+        <!-- Dice Roller -->
+        <div class="tool">
+            <h2><i class="fas fa-dice"></i> Dice Roller</h2>
+            <button onclick="rollDice()">
+                <i class="fas fa-redo"></i> Roll Dice
+            </button>
+            <div class="result-container" id="dice-result-container">
+                <p id="dice-result">Click to roll!</p>
+                <span class="dice" id="dice-emoji">🎲</span>
+            </div>
+        </div>
+
+        <!-- Random Quote Generator -->
+        <div class="tool">
+            <h2><i class="fas fa-quote-left"></i> Random Quote</h2>
+            <button onclick="newQuote()">
+                <i class="fas fa-random"></i> New Quote
+            </button>
+            <div class="result-container" id="quote-result-container">
+                <p id="quote-result" class="quote">Click the button for inspiration</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
