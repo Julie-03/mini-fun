@@ -3,48 +3,82 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mini Fun Tools</title>
+    <title>Fun Zone - Ice Breakers</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="container">
-        <h1>Mini Fun Tools</h1>
+    <!-- Fun floating emojis -->
+    <div class="emoji-float">🎉</div>
+    <div class="emoji-float">😄</div>
+    <div class="emoji-float">🎈</div>
+    <div class="emoji-float">✨</div>
 
-        <!-- Calculator -->
+    <div class="container">
+        <h1>🎪 Fun Zone!</h1>
+
+        <!-- Would You Rather -->
         <div class="tool">
-            <h2><i class="fas fa-calculator"></i> Calculator</h2>
+            <h2><i class="fas fa-question-circle"></i> Would You Rather?</h2>
+            <button onclick="generateWouldYouRather()">
+                <i class="fas fa-random"></i> Give Me A Dilemma!
+            </button>
+            <div class="result-container" id="wyr-result-container">
+                <p class="question-text">Ready for some tough choices?</p>
+            </div>
+        </div>
+
+        <!-- Truth or Dare -->
+        <div class="tool">
+            <h2><i class="fas fa-heart"></i> Truth or Dare</h2>
             <div class="input-group">
-                <input type="text" id="calc-input" placeholder="Try: 5 + 3 * 2" />
-                <button onclick="calculate()">
-                    <i class="fas fa-equals"></i> Calculate
+                <select id="tod-type">
+                    <option value="truth">Truth</option>
+                    <option value="dare">Dare</option>
+                    <option value="random">Surprise Me!</option>
+                </select>
+                <button onclick="generateTruthOrDare()">
+                    <i class="fas fa-fire"></i> Let's Go!
                 </button>
             </div>
-            <div class="result-container" id="calc-result-container">
-                <p id="calc-result">Enter an expression above</p>
+            <div class="result-container" id="tod-result-container">
+                <p>Choose your adventure above!</p>
             </div>
         </div>
 
-        <!-- Dice Roller -->
+        <!-- Funny Name Generator -->
         <div class="tool">
-            <h2><i class="fas fa-dice"></i> Dice Roller</h2>
-            <button onclick="rollDice()">
-                <i class="fas fa-redo"></i> Roll Dice
-            </button>
-            <div class="result-container" id="dice-result-container">
-                <p id="dice-result">Click to roll!</p>
-                <span class="dice" id="dice-emoji">🎲</span>
+            <h2><i class="fas fa-user-ninja"></i> Silly Name Generator</h2>
+            <div class="input-group">
+                <input type="text" id="real-name" placeholder="Enter your name">
+                <button onclick="generateSillyName()">
+                    <i class="fas fa-magic"></i> Transform Me!
+                </button>
+            </div>
+            <div class="result-container" id="name-result-container">
+                <p>Enter your name and get a hilarious alter ego!</p>
             </div>
         </div>
 
-        <!-- Random Quote Generator -->
+        <!-- Random Challenge -->
         <div class="tool">
-            <h2><i class="fas fa-quote-left"></i> Random Quote</h2>
-            <button onclick="newQuote()">
-                <i class="fas fa-random"></i> New Quote
+            <h2><i class="fas fa-trophy"></i> Random Challenge</h2>
+            <button onclick="generateChallenge()">
+                <i class="fas fa-bolt"></i> Challenge Me!
             </button>
-            <div class="result-container" id="quote-result-container">
-                <p id="quote-result" class="quote">Click the button for inspiration</p>
+            <div class="result-container" id="challenge-result-container">
+                <p>Ready to step out of your comfort zone?</p>
+            </div>
+        </div>
+
+        <!-- Mood Detector -->
+        <div class="tool">
+            <h2><i class="fas fa-smile"></i> Mood Magic</h2>
+            <button onclick="detectMood()">
+                <i class="fas fa-sparkles"></i> Read My Vibe
+            </button>
+            <div class="result-container" id="mood-result-container">
+                <p>Let me guess your current mood...</p>
             </div>
         </div>
     </div>
